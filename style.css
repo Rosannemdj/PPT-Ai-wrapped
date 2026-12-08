@@ -1,0 +1,262 @@
+:root {
+    color-scheme: dark;
+    font-family: Arial, Helvetica, sans-serif;
+    background: #0d0d0d;
+    color: #f5f3f8;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html,
+body {
+    min-width: 320px;
+    min-height: 100%;
+    margin: 0;
+}
+
+body {
+    background: #0d0d0d;
+}
+
+.year-recap {
+    position: relative;
+    display: flex;
+    min-height: 100vh;
+    min-height: 100svh;
+    flex-direction: column;
+    align-items: center;
+    overflow: hidden;
+    padding: 27px 16px 24px;
+}
+
+.recap-heading {
+    position: relative;
+    z-index: 1;
+    text-align: center;
+}
+
+.recap-heading h1 {
+    margin: 0;
+    font-size: 22px;
+    font-weight: 700;
+    line-height: 1.3;
+}
+
+.prompt-count {
+    margin: 20px 0 7px;
+    color: #8652f1;
+    font-size: 68px;
+    font-weight: 600;
+    letter-spacing: -3px;
+    line-height: 1;
+}
+
+.prompt-label {
+    margin: 17px 0 0;
+    font-size: 22px;
+    line-height: 1.3;
+}
+
+.prompt-art {
+    display: flex;
+    width: min(840px, 100%);
+    flex-direction: column;
+    gap: 19px;
+    margin-top: 40px;
+}
+
+.prompt-row {
+    display: flex;
+    height: 52px;
+    flex: none;
+    align-items: center;
+    justify-content: center;
+    gap: 16px;
+    transform: translateX(var(--shift));
+}
+
+.prompt-dot {
+    width: 32px;
+    height: 32px;
+    flex: none;
+    border-radius: 50%;
+    background: var(--purple);
+}
+
+.prompt-bar {
+    width: var(--bar-width);
+    height: 100%;
+    flex: none;
+    border-radius: 999px;
+    background: var(--purple);
+}
+
+.row-one {
+    --bar-width: 42%;
+    --purple: #35265b;
+    --shift: -30%;
+}
+
+.row-two {
+    --bar-width: 53%;
+    --purple: #412f6f;
+    --shift: -11%;
+}
+
+.row-three {
+    --bar-width: 64.5%;
+    --purple: #4b357c;
+    --shift: 9%;
+}
+
+.row-four {
+    --bar-width: 51%;
+    --purple: #5b3e95;
+    --shift: -20%;
+}
+
+.row-five {
+    --bar-width: 62%;
+    --purple: #6243aa;
+    --shift: 0%;
+}
+
+.row-six {
+    --bar-width: 48%;
+    --purple: #6c49c2;
+    --shift: 7%;
+}
+
+.row-seven {
+    --bar-width: 59.3%;
+    --purple: #7951db;
+    --shift: -10%;
+}
+
+@media (max-height: 650px) and (min-width: 601px) {
+    .year-recap {
+        padding-top: 20px;
+        padding-bottom: 20px;
+    }
+
+    .recap-heading h1 {
+        font-size: 20px;
+    }
+
+    .prompt-count {
+        margin-top: 12px;
+        margin-bottom: 5px;
+        font-size: 56px;
+    }
+
+    .prompt-label {
+        margin-top: 8px;
+        font-size: 19px;
+    }
+
+    .prompt-art {
+        gap: 12px;
+        margin-top: 20px;
+    }
+
+    .prompt-row {
+        height: 40px;
+    }
+
+    .prompt-dot {
+        width: 26px;
+        height: 26px;
+    }
+}
+
+.scroll-indicator {
+    position: absolute;
+    z-index: 2;
+    top: min(93.5%, 708px);
+    left: 50.5%;
+    display: grid;
+    width: 44px;
+    height: 44px;
+    place-items: center;
+    border-radius: 50%;
+    background: #090909;
+    transform: translate(-50%, -50%);
+}
+
+.scroll-indicator svg {
+    width: 25px;
+    height: 25px;
+    fill: none;
+    stroke: #f5f3f8;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+    stroke-width: 1.8;
+}
+
+@media (max-width: 600px) {
+    .year-recap {
+        padding: 30px 16px 20px;
+    }
+
+    .recap-heading h1 {
+        font-size: clamp(18px, 5vw, 22px);
+    }
+
+    .prompt-count {
+        font-size: clamp(58px, 16vw, 68px);
+    }
+
+    .prompt-label {
+        font-size: 19px;
+    }
+
+    .prompt-art {
+        gap: 16px;
+        margin-top: 42px;
+    }
+
+    .prompt-row {
+        height: clamp(34px, 10vw, 46px);
+        gap: 10px;
+    }
+
+    .prompt-dot {
+        width: clamp(22px, 7vw, 30px);
+        height: clamp(22px, 7vw, 30px);
+    }
+
+    .row-one {
+        --shift: -12%;
+    }
+
+    .row-two {
+        --shift: -4%;
+    }
+
+    .row-three {
+        --shift: 8%;
+    }
+
+    .row-four {
+        --shift: -8%;
+    }
+
+    .row-five {
+        --shift: 2%;
+    }
+
+    .row-six {
+        --shift: 6%;
+    }
+
+    .row-seven {
+        --shift: -3%;
+    }
+
+    .scroll-indicator {
+        width: 40px;
+        height: 40px;
+    }
+}
